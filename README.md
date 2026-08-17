@@ -2,7 +2,7 @@
 
 **VaultOne for teams.** A zero-knowledge, self-hostable enterprise vault API
 (Rust/axum + SQLite) with a React + Web Crypto client. Built on the
-[vaultone-core](https://github.com/vulone/vaultone-core) security engine.
+[vaultone-core](https://github.com/vul1e/vaultone-core) security engine.
 
 All encryption happens **in the browser**. The server stores only ciphertext,
 a strong verifier, and wrapped keys, a server compromise cannot reveal
@@ -87,7 +87,7 @@ POST /api/me/password | GET /api/me/export | DELETE /api/me
 ## Security
 
 All encryption happens in the browser on the
-[vaultone-core](https://github.com/vulone/vaultone-core) engine; the server
+[vaultone-core](https://github.com/vul1e/vaultone-core) engine; the server
 stores only ciphertext and hashes.
 
 ## License

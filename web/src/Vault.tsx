@@ -210,7 +210,7 @@ export function Vault({
               <div className="stat-grid">
                 <Stat value={statItems} label="Items" />
                 <Stat value={statMembers} label="Members" />
-                <Stat value={items.filter((i) => i.password).length > 0 ? `${Math.round((items.filter((i) => i.password).length / Math.max(1, items.length)) * 100)}%` : "—"} label="With passwords" />
+                <Stat value={items.filter((i) => i.password).length > 0 ? `${Math.round((items.filter((i) => i.password).length / Math.max(1, items.length)) * 100)}%` : "-"} label="With passwords" />
                 <div className="card stat-card flex items-center gap-3" style={{ justifyContent: "space-between" }}>
                   <div>
                     <div className="text-sm" style={{ fontWeight: 600 }}>Security score</div>
@@ -259,7 +259,7 @@ export function Vault({
                             <div className="flex-1" style={{ minWidth: 0 }}>
                               <div className="item-title truncate">{i.title}</div>
                               <div className="item-sub truncate flex items-center gap-1.5">
-                                {i.username || <span className="text-dim">—</span>}
+                                {i.username || <span className="text-dim">-</span>}
                                 {i.url && <><span>·</span><span className="flex items-center gap-0.5"><Link2 size={10} /> {hostname(i.url)}</span></>}
                               </div>
                             </div>
